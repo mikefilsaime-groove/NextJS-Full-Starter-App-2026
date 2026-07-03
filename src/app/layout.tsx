@@ -14,8 +14,8 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "PipeDrive Suite",
-  description: "PipeDrive Suite Application",
+  title: "Scale.gg NextJS Starter App Template",
+  description: "Production-ready Next.js starter app template for Scale.gg projects.",
 }
 
 export default function RootLayout({

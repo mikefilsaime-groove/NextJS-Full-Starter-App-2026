@@ -12,7 +12,7 @@ export async function GET(request: NextRequest) {
   // Sign in with credentials (will use dev user)
   try {
     await signIn("credentials", {
-      email: "admin@GrooveDigital.com",
+      email: "dev@example.com",
       password: "dev",
       redirect: true,
       redirectTo: callbackUrl,

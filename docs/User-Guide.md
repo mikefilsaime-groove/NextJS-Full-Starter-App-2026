@@ -1,31 +1,27 @@
-# User Guide
+# User Guide Template
 
-> Documentation for end users of the PipeDrive Suite application.
-
-## Table of Contents
-
-- [Getting Started](#getting-started)
-- [Features](#features)
-- [FAQ](#faq)
-
----
+> Starter user guide for apps created from the Scale.gg NextJS Starter App Template.
 
 ## Getting Started
 
-*Coming soon - This section will cover initial setup and first steps for users.*
-
----
+Replace this section with the first steps a new user should take after they sign in to your finished app.
 
 ## Features
 
-*Coming soon - Detailed feature documentation will be added as the application develops.*
+Document the features you add to the app. A useful format is:
 
----
+- What the feature does
+- Who should use it
+- Where to find it
+- What inputs are required
+- What output to expect
 
 ## FAQ
 
-*Coming soon - Frequently asked questions and answers.*
+Add common questions as the product develops.
 
----
+## Support
 
-**Last Updated:** January 2026
+Add support instructions, contact information, or escalation steps for the finished app.
+
+**Last Updated:** July 2026

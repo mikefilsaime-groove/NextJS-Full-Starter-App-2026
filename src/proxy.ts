@@ -6,7 +6,6 @@ export default auth((req) => {
   const isDevMode = process.env.NODE_ENV === "development"
   const isAuthPage = req.nextUrl.pathname.startsWith("/login")
   const isApiRoute = req.nextUrl.pathname.startsWith("/api")
-  const isDevLoginRoute = req.nextUrl.pathname === "/api/auth/dev-login"
 
   // Allow API routes and auth routes to pass through
   if (isApiRoute) {

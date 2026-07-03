@@ -1,195 +1,156 @@
-# NextJS-Full-Starter-App-2026
+# Scale.gg NextJS Starter App Template
 
-A production-ready, AI-agent optimized Next.js starter application built for **Scale.gg** apps. This stack is carefully curated to maximize AI-assisted development success rates—every package works seamlessly together and agents wire it correctly on the first pass.
+A production-ready Next.js starter template for building modern Scale.gg-style apps with AI coding tools like Codex, Claude Code, Cursor, and GitHub Copilot.
 
-## Why This Starter?
+This repository is meant to be copied into a new project, not edited directly for every app. It gives your AI assistant a clean, predictable stack so it can start building product features instead of spending the first hour wiring up the basics.
 
-Modern AI coding assistants (Claude, Cursor, GPT) perform best with a "clean lane" stack—technologies that have clear patterns, excellent documentation, and minimal configuration conflicts. This starter eliminates the setup friction so you can focus on building features.
+Repository URL:
 
-**Perfect for:**
-- SaaS applications
-- Internal tools & dashboards
-- AI-powered applications
-- Rapid prototyping with production-quality foundations
-
-## Tech Stack
-
-### Core Framework
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **Next.js** | 15+ | React framework with App Router & Turbopack |
-| **React** | 19 | UI library with Server Components |
-| **TypeScript** | 5 | Type safety |
-
-### Styling & UI
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **Tailwind CSS** | 4 | Utility-first CSS |
-| **shadcn/ui** | latest | Beautiful, accessible component library |
-| **tw-animate-css** | latest | Animation utilities |
-
-### Authentication
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **NextAuth.js** | 5 (Auth.js) | Authentication with dev auto-login |
-
-### Database
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **Prisma** | 7 | Type-safe ORM |
-| **PostgreSQL** | - | Production database |
-
-### State & Data
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **React Query** | 5 | Server state management |
-| **Zod** | 4 | Schema validation |
-| **React Hook Form** | 7 | Form handling |
-
-### Rich Text
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **Tiptap** | 3 | Headless rich text editor |
-
-### AI Services
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **Vercel AI SDK** | 6 | Unified AI interface |
-| **OpenAI SDK** | 6 | GPT models |
-| **Google Generative AI** | latest | Gemini models |
-
-### External APIs
-| Package | Version | Purpose |
-|---------|---------|---------|
-| **Pexels** | latest | Stock photos & videos |
-| **Firecrawl** | latest | Web scraping |
-| **Apify Client** | latest | Web automation |
-
-### Runtime
-- **Node.js 24.x LTS**
-
-## Features
-
-### Dev Auto-Login
-In development mode, authentication is bypassed automatically. Visit any page and you're instantly logged in as:
-```
-Email: admin@GrooveDigital.com
-Name:  Dev Admin
-Role:  admin
+```text
+https://github.com/mikefilsaime-groove/NextJS-Full-Starter-App-2026
 ```
 
-No login forms, no credentials—just start building. Production mode requires real authentication.
+## Fastest Start With Codex Or Claude Code
 
-### Pre-configured Theme
-Custom shadcn/ui theme with:
-- Light & dark mode support
-- OKLCH color space for better color manipulation
-- Custom shadow system
-- Typography scale with Inter + JetBrains Mono
+Give Codex or Claude Code the repo URL and paste this:
 
-### Type-Safe Everything
-- Prisma generates types from your schema
-- Zod schemas for runtime validation
-- NextAuth session types extended
-- Full TypeScript coverage
+```text
+Create a new app from this GitHub template:
+https://github.com/mikefilsaime-groove/NextJS-Full-Starter-App-2026
 
-## Quick Start
+Use it as the starting repository for my project. Clone it into a new folder named my-app, install dependencies with npm install, copy .env.example to .env, keep every environment value as a placeholder until I provide real credentials, run npm run lint and npm run build, then tell me the local dev command and which environment values I need to fill in.
+```
 
-### 1. Clone & Install
+Replace `my-app` with the name of the app you want to build.
+
+## Use The GitHub Template Button
+
+For people who prefer clicking instead of command lines:
+
+1. Open the repository on GitHub.
+2. Click **Use this template**.
+3. Choose **Create a new repository**.
+4. Name the new repository for your app.
+5. Choose public or private.
+6. Click **Create repository**.
+7. Give the new repository URL to Codex or Claude Code and ask it to install and run the app.
+
+Suggested prompt after you create your new repository:
+
+```text
+Please set up this Next.js app for local development:
+<paste your new repository URL here>
+
+Clone it, install dependencies, copy .env.example to .env, leave all placeholder environment values unchanged, run the lint and build checks, and then give me the command to start the app.
+```
+
+## Manual Quick Start
+
 ```bash
-git clone <repo-url> my-app
+git clone https://github.com/mikefilsaime-groove/NextJS-Full-Starter-App-2026.git my-app
 cd my-app
 npm install
+cp .env.example .env
+npm run dev
 ```
 
-### 2. Configure Environment
+Open [http://localhost:3000](http://localhost:3000).
+
+Development mode includes a safe fake auto-login user so you can start building without creating an auth system first.
+
+## What Is Included
+
+| Area | Stack |
+| --- | --- |
+| App framework | Next.js 16, React 19, TypeScript |
+| Styling | Tailwind CSS 4, shadcn/ui conventions, OKLCH theme tokens |
+| Auth | Auth.js / NextAuth 5 with development auto-login |
+| Database | Prisma 7 with PostgreSQL |
+| Data and validation | React Query, Zod, React Hook Form |
+| Rich text | Tiptap |
+| AI | Vercel AI SDK, OpenAI SDK, Google Gemini SDK |
+| External services | Pexels, Firecrawl, Apify clients |
+
+## Environment Variables
+
+Copy the example file before running the app:
+
 ```bash
 cp .env.example .env
 ```
 
-Edit `.env` with your credentials (see [Environment Variables](#environment-variables)).
+Every value in `.env.example` is intentionally fake. Do not put real credentials in `.env.example`, README files, screenshots, chat prompts, or committed code.
 
-### 3. Setup Database
-```bash
-# Start Postgres (local or cloud)
-npx prisma db push
-```
+Required for a real app:
 
-### 4. Run Development Server
-```bash
-npm run dev
-```
-
-Visit [http://localhost:3000](http://localhost:3000) - you'll be auto-logged in.
-
-## Environment Variables
-
-Copy `.env.example` to `.env` and configure:
-
-### Required
-| Variable | Description |
-|----------|-------------|
+| Variable | What it is |
+| --- | --- |
 | `DATABASE_URL` | PostgreSQL connection string |
-| `AUTH_SECRET` | NextAuth secret (generate with `openssl rand -base64 32`) |
-| `AUTH_URL` | Your app URL (http://localhost:3000 for dev) |
+| `AUTH_SECRET` | Auth.js secret, generated per app |
+| `AUTH_URL` | Local or deployed app URL |
 
-### AI Services (Optional)
-| Variable | Description |
-|----------|-------------|
-| `OPENAI_API_KEY` | OpenAI API key for GPT models |
+Optional service keys:
+
+| Variable | What it is |
+| --- | --- |
+| `OPENAI_API_KEY` | OpenAI API key |
 | `GEMINI_API_KEY` | Google Gemini API key |
-| `GOOGLE_GENERATIVE_AI_API_KEY` | Same as Gemini (required for Vercel AI SDK) |
-
-### External APIs (Optional)
-| Variable | Description |
-|----------|-------------|
-| `PEXELS_API_KEY` | Pexels stock photos & videos API |
-| `FIRECRAWL_API_KEY` | Firecrawl web scraping API |
-| `APIFY_API_KEY` | Apify web automation API |
-
-### Real-time (Optional)
-| Variable | Description |
-|----------|-------------|
-| `ABLY_API_KEY` | Ably real-time messaging |
+| `GOOGLE_GENERATIVE_AI_API_KEY` | Gemini key name used by some AI SDK examples |
+| `PEXELS_API_KEY` | Pexels API key |
+| `FIRECRAWL_API_KEY` | Firecrawl API key |
+| `APIFY_API_KEY` | Apify API key |
+| `ABLY_API_KEY` | Ably real-time key |
 | `PUSHER_APP_ID` | Pusher app ID |
 | `PUSHER_KEY` | Pusher key |
 | `PUSHER_SECRET` | Pusher secret |
-| `PUSHER_CLUSTER` | Pusher cluster region |
+| `PUSHER_CLUSTER` | Pusher cluster |
+
+Generate a real auth secret only inside your private `.env` file:
+
+```bash
+openssl rand -base64 32
+```
+
+## Development Commands
+
+```bash
+npm run dev      # Start the development server
+npm run lint     # Run ESLint
+npm run build    # Build for production
+npm run start    # Start the production build
+```
+
+## Database Commands
+
+```bash
+npx prisma db push
+npx prisma migrate dev --name init
+npx prisma generate
+npx prisma studio
+```
 
 ## Project Structure
 
-```
-├── docs/                    # Documentation
-│   ├── User-Guide.md
-│   ├── PRD.md
-│   └── Technical-Requirements-Doc.md
-├── prisma/
-│   └── schema.prisma        # Database schema
-├── src/
-│   ├── app/                 # Next.js App Router
-│   │   ├── api/
-│   │   │   └── auth/        # NextAuth routes
-│   │   ├── globals.css      # Tailwind + theme
-│   │   ├── layout.tsx       # Root layout
-│   │   └── page.tsx         # Home page
-│   ├── auth.ts              # NextAuth configuration
-│   ├── components/
-│   │   └── providers/       # React context providers
-│   ├── lib/
-│   │   └── utils.ts         # Utility functions (cn, etc.)
-│   └── middleware.ts        # Auth middleware
-├── .env.example             # Environment template
-└── package.json
+```text
+docs/                         Starter docs and product planning templates
+prisma/schema.prisma          Prisma database schema
+src/app/                      Next.js App Router pages and API routes
+src/app/api/auth/             Auth.js routes and development auto-login
+src/components/providers/     React providers
+src/lib/utils.ts              Shared utility helpers
+src/auth.ts                   Auth.js configuration
+src/proxy.ts                  Auth routing proxy
+.env.example                  Fake placeholder env values only
 ```
 
-## Scripts
+## Security Notes For New Apps
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server (Turbopack) |
-| `npm run build` | Build for production |
-| `npm run start` | Start production server |
-| `npm run lint` | Run ESLint |
+- `.env` and local env files are ignored by git.
+- `.env.example` must stay fake and safe to publish.
+- Development auto-login is for local development only.
+- Production auth currently redirects to `/login`; implement real production login before launch.
+- Do not paste real secrets into AI chats unless you intentionally trust that tool and account.
+- Rotate any credential immediately if it ever appears in a public commit, screenshot, or message.
 
 ## Adding shadcn/ui Components
 
@@ -197,61 +158,21 @@ Copy `.env.example` to `.env` and configure:
 npx shadcn@latest add button
 npx shadcn@latest add card
 npx shadcn@latest add input
-# etc.
 ```
 
-Browse components: [ui.shadcn.com](https://ui.shadcn.com)
-
-## Database Workflow
-
-```bash
-# Edit schema
-code prisma/schema.prisma
-
-# Push changes (dev)
-npx prisma db push
-
-# Create migration (prod)
-npx prisma migrate dev --name your_migration_name
-
-# Generate client
-npx prisma generate
-
-# Open Prisma Studio
-npx prisma studio
-```
+Browse components at [ui.shadcn.com](https://ui.shadcn.com).
 
 ## Deployment
 
-### Vercel (Recommended)
+Vercel is the easiest path for most Next.js apps:
+
 ```bash
 npm i -g vercel
 vercel
 ```
 
-### Docker
-```dockerfile
-FROM node:24-alpine
-WORKDIR /app
-COPY package*.json ./
-RUN npm ci --only=production
-COPY . .
-RUN npm run build
-CMD ["npm", "start"]
-```
-
-## Customizing the Theme
-
-Edit `src/app/globals.css` or use [tweakcn.com](https://tweakcn.com) to generate a new theme:
-
-```bash
-npx shadcn@latest add https://tweakcn.com/r/themes/<your-theme-id>
-```
+Add your real environment variables in the Vercel project settings. Do not commit them to the repo.
 
 ## License
 
 MIT
-
----
-
-Built for [Scale.gg](https://scale.gg) applications.

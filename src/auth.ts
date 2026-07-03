@@ -4,7 +4,7 @@ import Credentials from "next-auth/providers/credentials"
 // Dev user for local development - bypasses all auth
 const DEV_USER = {
   id: "dev-admin-001",
-  email: "admin@GrooveDigital.com",
+  email: "dev@example.com",
   name: "Dev Admin",
   role: "admin",
 } as const
@@ -17,7 +17,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
         email: { label: "Email", type: "email" },
         password: { label: "Password", type: "password" },
       },
-      async authorize(credentials) {
+      async authorize() {
         // In development, auto-login as dev admin
         if (process.env.NODE_ENV === "development") {
           return DEV_USER

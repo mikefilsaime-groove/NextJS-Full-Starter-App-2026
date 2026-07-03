@@ -1,13 +1,13 @@
-# Technical Requirements Document
+# Technical Requirements Document Template
 
-> Coming Soon
+> Technical planning document for apps created from the Scale.gg NextJS Starter App Template.
 
 ---
 
 ## Technology Stack
 
 ### Core Framework
-- **Next.js 15** - React framework with App Router
+- **Next.js 16** - React framework with App Router
 - **React 19** - UI library
 - **TypeScript 5** - Type safety
 
@@ -47,7 +47,7 @@
 
 ---
 
-## Sections (Planned)
+## Sections
 
 1. **Architecture Overview**
 2. **System Design**
@@ -61,4 +61,4 @@
 ---
 
 **Status:** Draft
-**Last Updated:** January 2026
+**Last Updated:** July 2026

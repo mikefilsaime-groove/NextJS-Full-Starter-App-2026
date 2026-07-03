@@ -6,7 +6,9 @@ export default async function Home() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background">
       <main className="flex flex-col items-center gap-8 p-8">
-        <h1 className="text-4xl font-bold text-foreground">PipeDrive Suite</h1>
+        <h1 className="text-center text-4xl font-bold text-foreground">
+          Scale.gg NextJS Starter App Template
+        </h1>
 
         {session?.user && (
           <div className="rounded-lg border border-border bg-card p-6 shadow-sm">

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to Claude Code (claude.ai/code) when working with this public Scale.gg starter template.
 
 ## Commands
 
@@ -26,7 +26,7 @@ npx shadcn@latest add <component>    # Add component (button, card, etc.)
 ## Architecture
 
 ### Tech Stack
-- **Next.js 15** (App Router, Turbopack)
+- **Next.js 16** (App Router, Turbopack)
 - **React 19** with Server Components
 - **TypeScript 5**, **Tailwind 4**, **shadcn/ui**
 - **NextAuth 5** (Auth.js), **Prisma 7** (PostgreSQL)
@@ -37,8 +37,8 @@ npx shadcn@latest add <component>    # Add component (button, card, etc.)
 
 Development mode has automatic authentication bypass:
 
-1. `src/middleware.ts` - Intercepts requests, redirects unauthenticated users to `/api/auth/dev-login` in dev mode
-2. `src/app/api/auth/dev-login/route.ts` - Signs in automatically as `admin@GrooveDigital.com`
+1. `src/proxy.ts` - Intercepts requests, redirects unauthenticated users to `/api/auth/dev-login` in dev mode
+2. `src/app/api/auth/dev-login/route.ts` - Signs in automatically as `dev@example.com`
 3. `src/auth.ts` - NextAuth config with `DEV_USER` constant, type augmentation for `role` field
 
 **In development**: No login required. Visit any page → auto-redirected → auto-signed in.
@@ -71,3 +71,9 @@ To update theme: `npx shadcn@latest add https://tweakcn.com/r/themes/<id>`
 - `src/lib/utils.ts` - `cn()` helper for className merging
 - `src/auth.ts` - NextAuth configuration and type augmentation
 - `docs/` - User guide, PRD, technical requirements
+
+## Public Template Safety
+
+- Keep `.env.example` fake and safe to publish.
+- Never commit `.env`, service account files, private keys, or real API credentials.
+- Keep product-specific or client-specific logic out of this starter unless it is intentionally reusable.
